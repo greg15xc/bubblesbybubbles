@@ -1,5 +1,5 @@
-/* ===== EDIT THIS FILE: your email, Instagram, and artwork list ===== */
-const ARTIST_EMAIL = "hello@bubblesbybubbles.com";   // where inquiries go
+/* ===== EDIT THIS FILE: Formspree link, Instagram, and artwork list ===== */
+const FORMSPREE_URL = "https://formspree.io/f/mnpdybnl";   // inquiries are sent here
 const INSTAGRAM_URL = "https://instagram.com/";      // your profile link
 
 const ART = [
