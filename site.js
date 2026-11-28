@@ -20,7 +20,7 @@
   dlg.innerHTML=`<form id="frm" novalidate><h3>Inquire</h3><p class="for" id="for"></p>
   <label>Your name<input id="n" name="name" required autocomplete="name"></label>
   <label>Your email<input id="e" name="email" type="email" required autocomplete="email"></label>
-  <label>Message<textarea id="m" name="message" placeholder="Tell me what you love about this piece and where it would be shipped."></textarea></label>
+  <label>Message<textarea id="m" name="message" placeholder="I'm interested in this artwork and would love to know more about the next steps toward bringing it into my home. I have a few questions..."></textarea></label>
   <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
   <p class="status" id="st" role="status"></p>
   <div class="actions"><button class="btn" type="submit" id="go">Send inquiry</button><button class="link" type="button" id="cancel">Cancel</button></div></form>
