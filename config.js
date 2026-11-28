@@ -1,6 +1,6 @@
 /* ===== EDIT THIS FILE: Formspree link, Instagram, and artwork list ===== */
 const FORMSPREE_URL = "https://formspree.io/f/mnpdybnl";   // inquiries are sent here
-const INSTAGRAM_URL = "https://instagram.com/";      // your profile link
+const INSTAGRAM_URL = "https://www.instagram.com/bubblesbybubbles_?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==";      // your profile link
 
 const ART = [
   // img: path to a photo, e.g. "images/pearl-season.jpg". Leave "" to show a placeholder.
