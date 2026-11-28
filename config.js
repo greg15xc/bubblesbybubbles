@@ -7,7 +7,7 @@ const ART = [
   // price: leave "" to show "Price on request".  status: "available" or "sold"
   {title:"Ferrari",  medium:"Resin Art",   size:"24 × 48 in", price:"$5000", status:"Sold", img:"images/Ferrari.jpeg"},
   {title:"Monopoly",    medium:"Resin Art", size:"24 × 48 in", price:"$5000", status:"Sold", img:"images/Monopoly.jpeg"},
-  {title:"Ducks", medium:"Resin Art",        size:"18 × 24 in", price:"$1000",     status:"available", img:"images/ducks.jpeg"},
+  {title:"Ducks", medium:"Resin Art",        size:"18 × 24 in", price:"$1000",     status:"available", img:"images/IMG_2497.jpeg"},
   {title:"Float",         medium:"Coming Soon",         size:"24 × 48 in", price:"", status:"available",      img:""},
   {title:"Two of Us",     medium:"Coming Soon",   size:"24 × 48 in", price:"", status:"available", img:""},
   {title:"Pop",           medium:"Coming Soon",        size:"24 × 48 in",  price:"", status:"available", img:""}
